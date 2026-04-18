@@ -1,0 +1,48 @@
+# 의도(Intent) 그룹 정의
+# 각 그룹에 예시 문장을 추가할수록 정확도가 올라갑니다
+
+intents:
+  알람_설정:
+    description: "알람 또는 기상 관련 명령"
+    examples:
+      - "오늘 오전 10시에 깨워줘"
+      - "오전 10시 알람"
+      - "10시에 일어나야 해"
+      - "내일 아침 7시 알람 맞춰줘"
+      - "wake me up at 10am"
+
+  조명_제어:
+    description: "조명 켜기/끄기 관련 명령"
+    examples:
+      - "불 꺼줘"
+      - "조명 off 해줘"
+      - "거실 불 켜줘"
+      - "Turn off the light"
+      - "전등 꺼"
+
+  날씨_조회:
+    description: "날씨 정보 요청"
+    examples:
+      - "오늘 날씨 어때?"
+      - "비 올까?"
+      - "내일 날씨 알려줘"
+      - "What's the weather today?"
+      - "우산 필요해?"
+
+  일정_관리:
+    description: "캘린더 및 일정 관련 명령"
+    examples:
+      - "내일 오후 2시에 회의 잡아줘"
+      - "다음 주 월요일 미팅 추가해줘"
+      - "오늘 일정 알려줘"
+      - "Schedule a meeting tomorrow"
+      - "3시 약속 취소해줘"
+
+  음악_제어:
+    description: "음악 재생/정지 관련 명령"
+    examples:
+      - "음악 틀어줘"
+      - "노래 꺼줘"
+      - "다음 곡으로 넘겨줘"
+      - "Play some music"
+      - "볼륨 높여줘"
